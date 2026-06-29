@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fix PowerShell UTF-8"
+  short_description: "Fix persistent PowerShell UTF-8 mojibake"
+  default_prompt: "Use $fix-powershell-utf8 to diagnose and permanently fix Windows PowerShell UTF-8 display issues."
